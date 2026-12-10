@@ -52,5 +52,5 @@ createRoot(document.getElementById("root")!).render(
     </ErrorBoundary>
   </StrictMode>,
 );
-// AFTER render — see src/js-flag.ts.
+// AFTER render - see src/js-flag.ts.
 enableJs();

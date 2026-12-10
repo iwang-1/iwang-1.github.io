@@ -110,7 +110,7 @@ BY_KEY.set(" ", "space");
 
 const TAP_MS = 190;
 
-/* Drawing geometry, in SVG user units. These are DRAWING dimensions — the same
+/* Drawing geometry, in SVG user units. These are DRAWING dimensions - the same
    class of value as a stroke width — not page type sizes. */
 const U = 34; /* one key unit */
 const GAP = 3; /* the gap a real board leaves between caps */

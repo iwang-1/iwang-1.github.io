@@ -41,7 +41,7 @@ export function LabelButton({
   );
 }
 
-/** ExternalLink — plain text anchor that opens in a new tab, with the same
+/** ExternalLink - plain text anchor that opens in a new tab, with the same
  *  screen-reader announcement as an external LabelButton. */
 export function ExternalLink({
   href,
@@ -64,8 +64,7 @@ export function ExternalLink({
 export function CopyEmailButton({ email }: { email: string }) {
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
 
-  // Both outcomes are transient: each reads as a receipt, not as a new label. "Copy blocked" used to be
-  // terminal (the guard returned early on anything but "copied"), so one denied clipboard permission renamed the.
+  // Both outcomes are transient: each reads as a receipt, not as a new label.
   useEffect(() => {
     if (state === "idle") return;
     const t = window.setTimeout(() => setState("idle"), 2400);

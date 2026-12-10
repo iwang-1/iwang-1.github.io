@@ -103,7 +103,7 @@ function mountCommandPalette(): void {
     const finish = () => {
       closeTimer = 0;
       overlay.hidden = true;
-      // remove inert BEFORE restoring focus — .focus() is a no-op inside an
+      // remove inert BEFORE restoring focus - .focus() is a no-op inside an
       // inert subtree, and lastFocused usually lives inside #root.
       root?.removeAttribute("inert");
       fab.removeAttribute("inert");
@@ -171,7 +171,7 @@ function mountCommandPalette(): void {
         const last = items[items.length - 1];
         const active = document.activeElement as HTMLElement | null;
         if (!active || !card?.contains(active)) {
-          // focus escaped the dialog (e.g. onto <body>) — pull it back in
+          // focus escaped the dialog (e.g. onto <body>) - pull it back in
           e.preventDefault();
           first.focus();
           return;
@@ -189,8 +189,7 @@ function mountCommandPalette(): void {
 
     if (typingTarget(e.target)) return;
 
-    // The key-tester truce. The hobby figure invites "type while hovering" and draws the home row — which
-    // contains both halves of the g→h "Go to Home" chord.
+    // The key-tester truce.
     if (armedKeyTester()) {
       resetChord();
       return;
@@ -270,7 +269,7 @@ function mountSweep(): void {
   let view: SweepView | null = null;
 
   // Resolve from the event's own target, so a re-rendered figure is picked up
-  // the first time a reader touches it — no MutationObserver, no retry timer.
+  // the first time a reader touches it - no MutationObserver, no retry timer.
   const resolve = (target: EventTarget | null): SweepView | null => {
     const figure = (target as Element | null)?.closest?.<HTMLElement>("figure.sweep") ?? null;
     if (!figure) return null;
@@ -306,8 +305,7 @@ function mountSweep(): void {
     }
   };
 
-  // Pointer → nearest sample on the throughput axis. Comparing x alone is the
-  // right model here: the reader is scrubbing a curve, not hunting a scatter.
+  // Pointer → nearest sample on the throughput axis.
   const nearest = (v: SweepView, clientX: number): number => {
     const rect = v.svg.getBoundingClientRect();
     if (rect.width === 0) return v.index;
@@ -373,7 +371,7 @@ function mountSweep(): void {
     { passive: true },
   );
 
-  /* The stepper buttons. Same `select()` path as the arrow keys — including `announce: true`, which is what
+  /* The stepper buttons. Same `select()` path as the arrow keys - including `announce: true`, which is what
      pans the window so the chosen dot is visible. */
   document.addEventListener("click", (event: MouseEvent) => {
     const btn = (event.target as Element | null)?.closest?.<HTMLElement>("[data-sweep-step]");
@@ -401,8 +399,7 @@ function mountSweep(): void {
   });
 }
 
-// Hash / contact nav The nav "Contact" link is /#contact. On the Home page that target exists, so a
-// same-document click should smooth-scroll to it.
+// Hash / contact nav The nav "Contact" link is /#contact.
 function scrollToHash(hash: string, smooth: boolean): boolean {
   if (!hash || hash === "#") return false;
   let target: HTMLElement | null = null;

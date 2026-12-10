@@ -4,13 +4,13 @@ import "./Boulder.css";
 
 type HoldType = "jug" | "crimp" | "sloper" | "pinch";
 
-/** One hold. `r` is rotation in degrees — holds are bolted on at whatever angle the setter chose, and a wall of
+/** One hold. `r` is rotation in degrees - holds are bolted on at whatever angle the setter chose, and a wall of
  * axis-aligned holds is the tell that nobody looked at one. */
 type Hold = { x: number; y: number; type: HoldType; r: number };
 
 /** The wall's holds, in viewBox units. */
 const HOLDS: Record<string, Hold> = {
-  /* THE START. Two hands on one big hold, feet low — where every line begins. */
+  /* THE START. Two hands on one big hold, feet low - where every line begins. */
   start: { x: 96, y: 268, type: "jug", r: -8 },
 
   /* THE LEFT LINE, the crimp ladder: small positive holds close together. Most
@@ -59,11 +59,11 @@ const HOLD_COUNT = Object.keys(HOLDS).length + OFF_ROUTE.length;
 /** Three sequences up the same boulder. All three finish on the same hold, because they are ways up one
  * boulder; two share a start, because two really would. */
 const ROUTES: readonly (readonly string[])[] = [
-  /* Left: the crimp ladder — most moves, smallest holds. */
+  /* Left: the crimp ladder - most moves, smallest holds. */
   ["start", "l1", "l2", "l3", "l4", "rest", "finish"],
-  /* Centre: the power line — fewest moves, and it carries the crux. */
+  /* Centre: the power line - fewest moves, and it carries the crux. */
   ["start", "c1", "c2", "c3", "rest", "finish"],
-  /* Right: the technical line — sideways first, so longer for the same height. */
+  /* Right: the technical line - sideways first, so longer for the same height. */
   ["start", "r1", "r2", "r3", "r4", "rest", "finish"],
 ];
 

@@ -1,4 +1,4 @@
-// GENERATED FILE — DO NOT EDIT BY HAND.
+// GENERATED FILE - DO NOT EDIT BY HAND.
 //
 // Written by scripts/generate-figures.mjs, which runs as the first half of
 // `prebuild`. Every number below is parsed from the benchmark file named in
@@ -31,7 +31,7 @@ export interface SweepSample {
   readonly readout: string;
 }
 
-/** THE SAMPLES, ORDERED BY THROUGHPUT ASCENDING — left-to-right on the log
+/** THE SAMPLES, ORDERED BY THROUGHPUT ASCENDING - left-to-right on the log
  *  x-axis, the order the arrow keys walk (src/enhance.ts sorts on
  *  data-sweep-x), and the order the transcription table's caption claims. The
  *  two series interleave: ef=256 sits between nprobe=4 and nprobe=1. Grouping
@@ -83,7 +83,7 @@ export const SWEEP_SOURCE = {
 } as const;
 
 /** THE FIGURE. A static inline SVG in datasheet grammar, animated by CSS
- *  keyframes INSIDE the element — no <script>, no SMIL — so the walking cursor
+ *  keyframes INSIDE the element - no <script>, no SMIL - so the walking cursor
  *  runs with JavaScript fully disabled and the numbers it visits are already in
  *  the static markup either way. Injected as markup because it is generated
  *  output, not a component: nothing here is meant to be edited by hand. */

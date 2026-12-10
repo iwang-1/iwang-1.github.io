@@ -7,7 +7,7 @@ import { Readout } from "./Readout";
 import { Reveal } from "./Reveal";
 
 /** Figure numbering across the site: the three system plates are fig. 01-03 in page order, and the Sweep labels
- * itself a detail of lodestone's plate rather than taking a number of its own — it used to be fig. */
+ * itself a detail of lodestone's plate rather than taking a number of its own - it used to be fig. */
 const FIRST_SYSTEM_FIGURE = 1;
 
 /** The plate label format, zero-padded: "fig. 02 · lodestone". */
@@ -24,7 +24,7 @@ const LINK_ROW: CSSProperties = {
 };
 
 /** `.system-feature` is a grid from 1024px up, and the plate's label and footnote are siblings of the two body
- * columns — so without this they would each take a single track and the footnote strip would run half. */
+ * columns - so without this they would each take a single track and the footnote strip would run half. */
 const PLATE_STRIP: CSSProperties = { gridColumn: "1 / -1" };
 
 function SystemDiagram({ kind }: { kind: FeaturedSystem["diagram"] }) {

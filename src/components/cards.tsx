@@ -20,7 +20,7 @@ function RoleLogo({ logo }: { logo: Role["logo"] }) {
   );
 }
 
-/** RoleCard — one role, plated: logo, title, the date range as an axis-style
+/** RoleCard - one role, plated: logo, title, the date range as an axis-style
  *  mono line, then the bullets. */
 export function RoleCard({ role }: { role: Role }) {
   return (
@@ -57,7 +57,7 @@ export function RoleCard({ role }: { role: Role }) {
   );
 }
 
-/** EduCard — the Home #education entry. */
+/** EduCard - the Home #education entry. */
 export function EduCard({ edu }: { edu: Education }) {
   return (
     <article className="sheet-block edu-card">

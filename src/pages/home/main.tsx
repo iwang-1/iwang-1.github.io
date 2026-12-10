@@ -184,6 +184,5 @@ createRoot(document.getElementById("root")!).render(
     </ErrorBoundary>
   </StrictMode>,
 );
-// After render, never before: `.js` is the receipt for a completed mount. See src/js-flag.ts — as an import
-// side effect it hid intact prerendered content whenever anything above threw.
+// After render, never before: `.js` is the receipt for a completed mount.
 enableJs();

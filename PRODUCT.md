@@ -1,4 +1,4 @@
-# PRODUCT.md — iwang-1.github.io
+# PRODUCT.md - iwang-1.github.io
 
 Durable product truth for Ivan Wang's personal recruiting site. Visual decisions
 live in [DESIGN.md](DESIGN.md); this file is who the site is for and what future
@@ -29,7 +29,7 @@ actually built, (3) can I verify any of it, (4) how do I contact him.
 
 ## What the site is for
 
-One job: **get Ivan interviews for Summer 2027 software engineering roles** —
+One job: **get Ivan interviews for Summer 2027 software engineering roles** -
 both new-grad full-time AND Summer 2027 internships. He is genuinely eligible for
 both (confirmed 2026-07-31: the combined UMD B.S./M.S. can extend past May 2027),
 so no copy may address only one of the two audiences or imply a single track.
@@ -44,14 +44,14 @@ it is "here is the raw file."
 ## Product facts future work must preserve
 
 - **UMD CS combined B.S./M.S., Departmental Honors (research track).** Graduating
-  May 2027, extendable — so BOTH intern and new-grad framing must stay valid.
+  May 2027, extendable - so BOTH intern and new-grad framing must stay valid.
 - **AWS SDE intern, Summer 2026** (May–Aug 2026), EC2 Networking. Date-anchored
   always; a bare present-tense "AWS SDE intern" goes stale.
 - **Three flagship public repos** with committed benchmarks: `parallax-kv`
   (Raft KV), `accretion-db` (LSM engine), `lodestone` (vector search). Plus eight
   more public repos surfaced on `/projects/`.
 - **Open to relocating anywhere in the US** (confirmed 2026-07-31). No home metro
-  is named on the site, deliberately — maximum geographic breadth.
+  is named on the site, deliberately - maximum geographic breadth.
 - **Email is the only contact channel offered**: ivanwang8989@gmail.com.
   Deliberate: no phone number anywhere on the site, ever.
 - **No resume PDF is published.** `verify.mjs` enforces the absence two ways: no
@@ -85,7 +85,7 @@ it is "here is the raw file."
 5. ~~**Dark-first.** A light theme was explicitly rejected.~~ **REVERSED
    2026-08-04 by owner direction.** The owner's judgement on the dark
    measurement-report world was "it looks like ai", and the replacement
-   direction (DOUBLE-SHOT — a mechanical-keyboard spec sheet, see DESIGN.md) is
+   direction (DOUBLE-SHOT - a mechanical-keyboard spec sheet, see DESIGN.md) is
    light by construction: it is a printed datasheet on stock. The earlier
    rejection is recorded rather than deleted because it was a real owner
    decision and this is a real reversal of it, not drift. Two consequences bind
@@ -101,10 +101,10 @@ it is "here is the raw file."
   number traces to a committed artifact; `FACTS.md` maps them.
 - **Four gates must stay green** (all four, at every commit): `npm run check`
   (rendered-string fact gate), `npm run lint`, `npm run build`, `npm run verify`
-  (Playwright: 12 page-viewport combos — locked facts, nav structure, 7 timeline
+  (Playwright: 12 page-viewport combos - locked facts, nav structure, 7 timeline
   roles, the climbing labels, caption/figure non-overlap, primary-CTA contrast at
   rest AND hover, **light-surface luminance** (a two-sided 0.62–0.93 band, which
-  REPLACED the dark-surface ceiling on 2026-08-04 — see the reversal at
+  REPLACED the dark-surface ceiling on 2026-08-04 - see the reversal at
   constraint 5), **no italic anywhere** (the DOUBLE-SHOT derived rule), both
   reduced-motion strings, no horizontal overflow), plus a private confidentiality
   scanner outside the repo. `npm run typecheck` is a fifth, and the build runs
@@ -116,7 +116,7 @@ it is "here is the raw file."
   (`verify.mjs:494–536`), both home-page-only. The wrap gate is the one to know
   about, because it exists as evidence that the combos are not a safety net: it was
   added 2026-08-02 after **all twelve combos reported PASS with its defect live at
-  verify's own 390px mobile viewport** — `parallax-kv` and `accretion-db` breaking
+  verify's own 390px mobile viewport** - `parallax-kv` and `accretion-db` breaking
   across two lines. Nothing else could see it (the boxes do not intersect, so the
   overlap gate is silent by construction; there is no document overflow), and it
   counts LINE BOXES per painted text node against 1 rather than asserting a width,
@@ -132,7 +132,7 @@ it is "here is the raw file."
 ## Deploy and workflow constraints
 
 - GitHub Actions deploys `dist/` on every push to `main`. **CI runs only the fact
-  gate and the build — not lint, not verify** — so a verify-class regression
+  gate and the build - not lint, not verify** - so a verify-class regression
   deploys silently. Run all four gates locally before committing.
 - **Ivan runs every `git push` himself.** Agents commit; they never push.
 

@@ -58,7 +58,7 @@ export function Sweep() {
       className="plate sweep"
       tabIndex={0}
       role="group"
-      /* Same string a sighted reader sees in the figcaption below — see the note
+      /* Same string a sighted reader sees in the figcaption below - see the note
          on SweepTable's caption. */
       aria-label="FIG. 03 DETAIL, lodestone recall against throughput: ten measured samples. Move the pointer across the plot, or use the arrow keys, to read each sample."
     >

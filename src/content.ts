@@ -1,5 +1,4 @@
-// Single source of truth for everything the site renders, consumed by all four page entries. Numbers come
-// from public artifacts and the verified portfolio facts sheet; re-verify against facts.md before every deploy.
+// Single source of truth for everything the site renders, consumed by all four page entries.
 
 export const person = {
   name: "Ivan Wang",
@@ -9,7 +8,7 @@ export const person = {
 };
 
 // ---------------------------------------------------------------------------
-// Home — hero, About.
+// Home - hero, About.
 
 // The readout rail is the fold-level proof: three repos, one measured cell each, every value already
 // carried by featuredSystems.metrics.
@@ -57,8 +56,7 @@ export const hero = {
   ],
   // The line under the cta row.
   emailLine: "Resume on request",
-  // The paid production work, in the hero in body type. It is the highest-signal thing a new grad has and
-  // the one thing GitHub can't show, and it used to render only as a mono aside two screens down.
+  // The paid production work, in the hero in body type.
   awsLine: {
     text: "This summer I'm an SDE intern on EC2 Networking at AWS, where I built an agent that migrated seven production canaries from Scala to Java, cutting each one from about a week of work to about a day.",
     linkText: "Full timeline",
@@ -107,7 +105,7 @@ export interface FeaturedSystem {
   limits?: string;
   /** One first-person aside, in body register, on one plate only. */
   aside?: string;
-  /** The plate footnote's measurement conditions — what the numbers were
+  /** The plate footnote's measurement conditions - what the numbers were
    *  measured on, in the same shape as the axis labels in the repo's own plot. */
   provenance: string;
   repoHref: string;
@@ -133,8 +131,7 @@ export const featuredSystems: FeaturedSystem[] = [
     limits:
       // "election-safety check", not "linearizability checker"
       "† The first bug the harness caught was in my own election-safety check, not in consensus. Not built: chunked snapshot streaming or incremental snapshots.",
-    // One plate carries an aside so the three do not read as one filled-in template. It restates the
-    // footnote's checker-bug fact in plain prose; no second copy of any number.
+    // One plate carries an aside so the three do not read as one filled-in template.
     provenance:
       "3 nodes · soak: 6 simulated clients, virtual time · throughput: localhost, c=64, Apple M3 Max, 4 KiB fsync p50 ≈ 3.96 ms · measured 2026-11-13",
     repoHref: "https://github.com/iwang-1/parallax-kv",
@@ -149,8 +146,7 @@ export const featuredSystems: FeaturedSystem[] = [
     // Two of the three labels are already English.
     metrics: [
       { value: "1,408 w/s", label: "durable writes · c=64" },
-      // p99 = the 99th percentile, i.e. all but the slowest hundredth. Names
-      // what the 60 ms IS; asserts nothing the label did not already say.
+      // p99 = the 99th percentile, i.e. all but the slowest hundredth.
       { value: "60 ms", label: "p99 latency · c=64", plain: "near-worst-case write time" },
       { value: "2.9M", label: "client operations checked" },
     ],
@@ -178,8 +174,7 @@ export const featuredSystems: FeaturedSystem[] = [
     chips: ["Rust", "LSM tree", "group commit", "crash consistency", "proptest"],
     diagram: "lsm",
     metrics: [
-      // "wal-bound" and "group commit" are both jargon; the gloss says what the batching is. No number, and
-      // no claim about the rest of the engine — the footnote's † already states the compaction limit.
+      // "wal-bound" and "group commit" are both jargon; the gloss says what the batching is.
       { value: "~29x", label: "WAL-bound group commit", plain: "gain from batching log writes" },
       // Verbatim from the hero rail's approved gloss for the same label, so
       // "fdatasync p50" is never translated two different ways on one page.
@@ -208,8 +203,7 @@ export const featuredSystems: FeaturedSystem[] = [
     chips: ["Rust", "HNSW", "IVF-PQ", "AVX-512 & NEON SIMD", "RAG retrieval"],
     diagram: "ann",
     metrics: [
-      // Verbatim from the hero rail's approved gloss for recall@10. "queries/sec
-      // · 1 core" below it is already English and gets none.
+      // Verbatim from the hero rail's approved gloss for recall@10.
       { value: "0.976", label: "HNSW recall@10", plain: "top-10 search accuracy" },
       { value: "~31.8K", label: "queries/sec · 1 core" },
     ],
@@ -254,7 +248,7 @@ export const education: Education[] = [
 ];
 
 // ---------------------------------------------------------------------------
-// Skills — focused on tools backed by experience or public work.
+// Skills - focused on tools backed by experience or public work.
 
 // Four rows, not two: the same items in the same mono/interpunct grammar, but the 22-item "Tools &
 // frameworks" run was a 276-character grey wall in which a fast reader keyword-matching against a req found nothing.

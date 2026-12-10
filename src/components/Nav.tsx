@@ -47,7 +47,7 @@ function FigureMark() {
   );
 }
 
-/** Shared sticky nav; the active tab is set at build time via props — no
+/** Shared sticky nav; the active tab is set at build time via props - no
  *  route sniffing, no JS behavior at all (plain <a href> everywhere). */
 export function Nav({ active }: { active: ActiveTab }) {
   const progressRef = useRef<HTMLDivElement>(null);
