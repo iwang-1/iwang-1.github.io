@@ -233,7 +233,7 @@ Instructor`.
 | # | Rendered | Source | Checked |
 | --- | --- | --- | --- |
 | 1 | **Software Development Engineer Intern**, Amazon Web Services (AWS) - EC2 Networking (Amazon VPC), May 2026 – Aug 2026, Herndon VA | content.ts:428–431; résumé lines 95–98 | **EYE** |
-| 1 | Bullet (a): autonomous Claude Code agent with custom skills, **seven** production EC2/VPC canaries Scala → Java + JUnit 5, **~1 week → ~1 day** per test, gated on live integration testing | content.ts:434; résumé line 100 | **EYE (résumé)** |
+| 1 | Bullet (a): autonomous Claude Code agent with custom skills, **eight** EC2/VPC canaries Scala → Java + JUnit 5 (first by hand, the rest with the agent; corrected 2026-12-11), **~1 week → ~1 day** per test, gated on live integration testing | content.ts:434; résumé line 100 | **EYE (résumé)** |
 | 1 | Bullet (b): canary framework extended with AWS SDK v2, CDK, CloudWatch; LIFO resource cleanup; VPC suite spanning **eight AWS services** in us-east-1; an authentication fix that unblocked CI | content.ts:435; résumé line 101 | **EYE (résumé)** |
 | 1 | ProofChips: `7 agent-migrated tests` · `~1 week → ~1 day/test` · `8 AWS services` | content.ts:437 | **GATE** - `"7 agent-migrated tests"` is a locked `/experience/` fact |
 | 2 | **Software Engineer Intern**, University of Maryland (Observatory), May 2025 – Sep 2025, College Park MD | content.ts:440–443; résumé lines 105–106 | **EYE** |
@@ -588,7 +588,7 @@ cheap, because none of the three is load-bearing.
    commits through 2026-08-06. Not a factual claim about Ivan, and nothing gates
    it, but it is a stale machine-readable assertion about the site.
 
-8. **The AWS bullet metrics as a set.** Every AWS figure the site renders (seven
+8. **The AWS bullet metrics as a set.** Every AWS figure the site renders (eight
    canaries, ~1 week → ~1 day, eight AWS services, the auth fix) traces to the
    résumé and nowhere else - by design, since the underlying work is not public.
    That means **no gate and no artifact can check them**; they rest entirely on
@@ -638,6 +638,5 @@ new data). Repo README paths are relative to each repo's root.
 | parallax-kv, accretion-db, lodestone slides | unchanged; see the rows above |
 | Hero: "Projects and open source / Databases, AI agents, AWS Trainium" | describes the project list; no job-search wording on the page |
 | Open source grid: 11 cards, one per company, plus an "All pull requests on GitHub" link card; wording "Fix for ..." and "See the pull request", no status labels | `gh api` checked 2026-12-11, all by iwang-1: microsoft/edit #1009, NVIDIA/cudaq-pulse #923, uber/h3-go #183 (merged); apple/swift-nio #3791, abseil/abseil-cpp #2501, meta/rocksdb #15675, Netflix/spectator-go #136, spotify/voyager #163, airbnb/visx #2044, DataDog/sketches-go #99 (open); UMD Observatory links the author-filtered PR list of warnerem/CCD-data-archive. Status is deliberately not shown. |
-| AWS section: four steps (Scala canary, Claude Code agent + custom skills, Java and JUnit 5, live integration test) and a before/after bar, "About a week" vs "About a day" (day bar is one seventh of the week bar, no new numbers) | unchanged facts from the resume bullets in `src/content.ts` (AWS role) |
 | "Two of these are for AWS Trainium: nki-tiny-llama and nki-repair-bench" | both repos target AWS Trainium (NKI); see their READMEs |
-| AWS stepper captions: "One of the seven production EC2/VPC canaries, written in Scala."; "The agent, using custom skills, reads the Scala canary and writes the Java version."; "The rewritten canary in Java, with JUnit 5 tests."; "The migrated canary is gated on a test against the live service." Pictures are abstract (code blocks, check marks); no numbers beyond "seven" | same resume bullets as the AWS role in `src/content.ts` ("gated on live integration testing") |
+| AWS section (static page): heading "What I built at AWS."; intro "all eight VPC control-plane test files ... Scala to Java and JUnit 5 ... first by hand ... files 2 to 8 with [the agent workflow] ... file 1 again"; five steps (Migrate the tests; The agent workflow; Shared test toolkit; Cloud setup and pipeline; Checking it is right) with abstract pictures; before/after bars "About a week" and "About a day"; limits line "Week to day is my estimate; the migration was done with the agent plus my review." | Ivan-confirmed AWS notes (`bank/experience/aws.md`, `bank/METRICS_CONFIRMED.md`, 2026-12-04). Counts keep "about": about 17 helpers, about 13 waiters, about 29 differences, 16 of 16 injected faults detected, 15+ engineers. "About 40% faster ... about 60% fewer incorrect generated tests" is attached to the agent workflow only, never to canary runtime. Service scale numbers, internal names and offer wording are deliberately absent. |

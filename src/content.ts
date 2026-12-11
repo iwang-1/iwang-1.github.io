@@ -58,7 +58,7 @@ export const hero = {
   emailLine: "Resume on request",
   // The paid production work, in the hero in body type.
   awsLine: {
-    text: "This summer I'm an SDE intern on EC2 Networking at AWS, where I built an agent that migrated seven production canaries from Scala to Java, cutting each one from about a week of work to about a day.",
+    text: "This summer I'm an SDE intern on EC2 Networking at AWS, where I built an agent that migrated EC2/VPC canaries from Scala to Java, cutting each one from about a week of work to about a day.",
     linkText: "Full timeline",
     href: "/experience/",
   },
@@ -318,7 +318,7 @@ export const engineeringRoles: Role[] = [
     location: "Herndon, VA",
     logo: { kind: "img", src: "/logos/aws.png", alt: "Amazon Web Services logo", w: 200, h: 200 },
     bullets: [
-      "Built an autonomous Claude Code agent with custom skills that migrated seven production EC2/VPC canaries from Scala to Java and JUnit 5, reducing per-test migration from about one week to about one day, gated on live integration testing.",
+      "Built an autonomous Claude Code agent with custom skills that migrated EC2/VPC canaries from Scala to Java and JUnit 5 (eight in all, the first by hand), reducing per-test migration from about one week to about one day, gated on live integration testing.",
       "Extended an existing canary framework with AWS SDK v2, CDK, and CloudWatch, adding LIFO resource cleanup, a VPC test suite spanning eight AWS services in us-east-1, and an authentication fix that unblocked CI.",
     ],
     chips: ["7 agent-migrated tests", "~1 week → ~1 day/test", "8 AWS services"],

@@ -11,7 +11,7 @@ page.
 ## What's on the page
 
 - **Cover:** who I am, with the name typing itself in.
-- **Work at AWS:** the agent workflow I built, as a four-step stepper (each step has its own picture, advancing on a timer, with buttons and arrow keys) and a before/after bar (about a week to about a day).
+- **Work at AWS:** the work I did, as a five-step stepper (each step has its own picture, advancing on a timer, with buttons and arrow keys) and a before/after bar (about a week to about a day).
 - **Things I've built:** my projects in a rotating window, nine headline
   projects first (parallax-kv, accretion-db, lodestone, nki-tiny-llama,
   nki-repair-bench, RelayBench, agent-sandbox, llm-gateway, ledger-agent). Use
