@@ -11,15 +11,15 @@ page.
 ## What's on the page
 
 - **Cover:** who I am, with the name typing itself in.
-- **Work at AWS:** the agent workflow I built, with a short animation.
+- **Work at AWS:** the agent workflow I built, as four steps and a before/after bar (about a week to about a day).
 - **Things I've built:** my projects in a rotating window, nine headline
   projects first (parallax-kv, accretion-db, lodestone, nki-tiny-llama,
   nki-repair-bench, RelayBench, agent-sandbox, llm-gateway, ledger-agent). Use
   the arrow buttons, the arrow keys or swipe; each project has its own small
   animation, and every result comes from that repo's README.
-- **Open source:** merged fixes (Microsoft, Uber, NVIDIA and the UMD
-  Observatory archive) listed apart from open pull requests, with a live GitHub
-  search for the open ones and a link to the closed ones.
+- **Open source:** one grid of pull requests to other projects (Microsoft, Uber, NVIDIA,
+  the UMD Observatory archive, Netflix, Google, Meta, Airbnb, Spotify, Apple, Datadog),
+  with a link to the full live list on GitHub. The cards carry no status labels.
 - **Experience:** every role in order, from my current internship back to
   community work.
 - **Contact:** email, LinkedIn and GitHub.
