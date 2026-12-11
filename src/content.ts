@@ -22,7 +22,7 @@ export const hero = {
     "I mostly build things to find out how they work. Outside of work I'm into mechanical keyboards, bouldering, and keeping up with tech.",
   // Both tracks, because he is eligible for both (confirmed 2026-07-31: the combined B.S./M.S. can extend
   // past May 2027).
-  availability: "Open to Summer 2027 internships and new-grad roles · relocating anywhere in the US",
+  availability: "Open to relocating anywhere in the US",
   // "Three OF the things": eleven public repos exist, and a rail that reads as the complete portfolio is
   // what makes a broad body of work look like one track.
   readoutLead: "Three of the things I've built, with one measured result each. The names link to the code.",
@@ -631,7 +631,7 @@ export const contact = {
   heading: "Get in touch",
   // "Full resume on request" removes the screener's dead end without shipping a pdf.
   body:
-    "I'm looking for Summer 2027 software engineering internships and new-grad roles. Email is the fastest way to reach me, and I can send a full resume on request.",
+    "Email is the fastest way to reach me, and I can send a full resume on request.",
 };
 
 export const footer = {

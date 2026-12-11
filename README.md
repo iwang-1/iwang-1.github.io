@@ -3,19 +3,23 @@
 **Live at <https://iwang-1.github.io/>**
 [![deploy](https://github.com/iwang-1/iwang-1.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/iwang-1/iwang-1.github.io/actions/workflows/deploy.yml)
 
-![Home page: a large Ivan Wang title on a dark navy background, with a summary of my role, studies and what I'm looking for](docs/live-home.png)
+![Home page: a large Ivan Wang title on a dark navy background, with a summary of my role and studies](docs/live-home.png)
 
 My personal portfolio: projects, open source fixes and work experience, in one
-page. I'm looking for new-grad software engineering roles.
+page.
 
 ## What's on the page
 
-- **Cover:** who I am and what I'm looking for, with the name typing itself in.
+- **Cover:** who I am, with the name typing itself in.
 - **Work at AWS:** the agent workflow I built, with a short animation.
-- **Things I've built:** all my projects in a rotating window. Use the arrow
-  buttons, the arrow keys or swipe; each project has its own small animation.
-- **Open source:** one bug fix per company, from projects at Netflix, Google,
-  Meta, Uber, Airbnb, Spotify, Datadog, Apple and Microsoft.
+- **Things I've built:** my projects in a rotating window, nine headline
+  projects first (parallax-kv, accretion-db, lodestone, nki-tiny-llama,
+  nki-repair-bench, RelayBench, agent-sandbox, llm-gateway, ledger-agent). Use
+  the arrow buttons, the arrow keys or swipe; each project has its own small
+  animation, and every result comes from that repo's README.
+- **Open source:** merged fixes (Microsoft, Uber, NVIDIA and the UMD
+  Observatory archive) listed apart from open pull requests, with a live GitHub
+  search for the open ones and a link to the closed ones.
 - **Experience:** every role in order, from my current internship back to
   community work.
 - **Contact:** email, LinkedIn and GitHub.
