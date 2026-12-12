@@ -17,9 +17,8 @@ page.
   nki-repair-bench, RelayBench, agent-sandbox, llm-gateway, ledger-agent). Use
   the arrow buttons, the arrow keys or swipe; each project has its own small
   animation, and every result comes from that repo's README.
-- **Open source:** one card per company (Microsoft, NVIDIA, Uber, Apple, Google, Meta,
-  Netflix, Notion, Snowflake, Confluent, UMD Observatory), each linking to a pull request, plus a
-  link to the full live list on GitHub. The cards carry no status labels.
+- **Open source:** nine company cards (NVIDIA, Uber, Microsoft, Confluent, Apple, Google, Meta, Netflix, Notion), each linking to a pull request, plus a
+  link to the other fixes on GitHub. The cards carry no status labels.
 - **Experience:** every role in order, from my current internship back to
   community work.
 - **Contact:** email, LinkedIn and GitHub.
