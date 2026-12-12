@@ -364,7 +364,8 @@ section.path{padding-block:90px}
 @keyframes say-day{0%,32%{opacity:0;transform:translateY(10px)}44%,80%{opacity:1;transform:none}90%,100%{opacity:0;transform:translateY(10px)}}
 
 .oss .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-@media(max-width:760px){.oss .grid{grid-template-columns:1fr}}
+.oss .grid{max-width:960px;margin-inline:auto}.oss .grid a{aspect-ratio:1/1}.oss .grid a p{font-size:15.5px}
+@media(max-width:900px){.oss .grid{grid-template-columns:1fr;max-width:420px}}
 .oss .more{display:inline-block;margin-top:28px;font-weight:700;color:var(--link);border-bottom:1px solid var(--link);padding-bottom:2px}
 
 .looks{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
