@@ -11,14 +11,14 @@ page.
 ## What's on the page
 
 - **Cover:** who I am, with the name typing itself in.
-- **Work at AWS:** the work I did, as a five-step stepper (each step has its own picture, advancing on a timer, with buttons and arrow keys) and a before/after bar (about a week to about a day).
+- **Work at AWS:** the work I did, as a five-step stepper (each step has its own picture, advancing on a timer until you pick a step).
 - **Things I've built:** my projects in a rotating window, nine headline
   projects first (parallax-kv, accretion-db, lodestone, nki-tiny-llama,
   nki-repair-bench, RelayBench, agent-sandbox, llm-gateway, ledger-agent). Use
   the arrow buttons, the arrow keys or swipe; each project has its own small
   animation, and every result comes from that repo's README.
-- **Open source:** nine company cards (Apple, NVIDIA, Uber, Microsoft, Confluent, Google, Meta, Netflix, Notion), each linking to a pull request, plus a
-  link to the other fixes on GitHub. The cards carry no status labels.
+- **Open source:** nine company cards (Apple, NVIDIA, Uber, Microsoft, Confluent, Google, Meta, Netflix, Notion), each linking to a pull request and marked Merged or In review, plus a
+  link to the other fixes on GitHub.
 - **Experience:** every role in order, from my current internship back to
   community work.
 - **Contact:** email, LinkedIn and GitHub.
@@ -30,7 +30,8 @@ setting the graphics stay still, but the AWS steps still advance.
 
 The published page is a single static file, [`static/index.html`](static/index.html),
 with its styles and scripts inside it. There is no build step and nothing to
-install.
+install. Before publishing, `.github/check.mjs` checks the script, the in-page
+links and the GitHub links.
 
 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) publishes the
 `static/` folder to GitHub Pages on every push to `main`.
@@ -47,10 +48,3 @@ To change the site, edit `static/index.html` and push to `main`. To look at it
 locally, open the file in a browser.
 
 The page makes no requests to other sites and has no trackers or analytics.
-
-## Older version of the site
-
-The rest of the repository, including `src/`, `scripts/`, `verify.mjs` and the
-`PRODUCT.md`, `DESIGN.md` and `FACTS.md` notes, is the earlier multi-page React
-site. It is kept for reference and is **not what is published now**, so those
-notes describe the previous design.

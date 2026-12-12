@@ -20,6 +20,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
+      - run: node .github/check.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: static
