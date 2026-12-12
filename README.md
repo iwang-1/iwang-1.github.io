@@ -18,14 +18,14 @@ page.
   the arrow buttons, the arrow keys or swipe; each project has its own small
   animation, and every result comes from that repo's README.
 - **Open source:** one card per company (Microsoft, NVIDIA, Uber, Apple, Google, Meta,
-  Netflix, Spotify, Airbnb, Datadog, UMD Observatory), each linking to a pull request, plus a
+  Netflix, Notion, Snowflake, Datadog, UMD Observatory), each linking to a pull request, plus a
   link to the full live list on GitHub. The cards carry no status labels.
 - **Experience:** every role in order, from my current internship back to
   community work.
 - **Contact:** email, LinkedIn and GitHub.
 
-A **Pause motion** button stops every animation, and the page also respects the
-visitor's reduced-motion setting.
+A **Pause motion** button stops every animation and the AWS stepper. With a reduced-motion
+setting the graphics stay still, but the AWS steps still advance.
 
 ## How it's published
 
